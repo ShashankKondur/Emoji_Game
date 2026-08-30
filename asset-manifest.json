@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Emoji_Game/static/css/main.709e326e.chunk.css",
+    "main.js": "/Emoji_Game/static/js/main.570072d7.chunk.js",
+    "main.js.map": "/Emoji_Game/static/js/main.570072d7.chunk.js.map",
+    "runtime-main.js": "/Emoji_Game/static/js/runtime-main.1d19f885.js",
+    "runtime-main.js.map": "/Emoji_Game/static/js/runtime-main.1d19f885.js.map",
+    "static/js/2.06ae7782.chunk.js": "/Emoji_Game/static/js/2.06ae7782.chunk.js",
+    "static/js/2.06ae7782.chunk.js.map": "/Emoji_Game/static/js/2.06ae7782.chunk.js.map",
+    "index.html": "/Emoji_Game/index.html",
+    "static/css/main.709e326e.chunk.css.map": "/Emoji_Game/static/css/main.709e326e.chunk.css.map",
+    "static/js/2.06ae7782.chunk.js.LICENSE.txt": "/Emoji_Game/static/js/2.06ae7782.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.1d19f885.js",
+    "static/js/2.06ae7782.chunk.js",
+    "static/css/main.709e326e.chunk.css",
+    "static/js/main.570072d7.chunk.js"
+  ]
+}
